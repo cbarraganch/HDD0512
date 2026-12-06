@@ -10,4 +10,4 @@ jobs:
       runs-on: ubuntu-latest
       steps:
          - name: "Mostrar mensaje"
-           run: echo "Hola mundo"
+           run: echo "Adios a todos"
