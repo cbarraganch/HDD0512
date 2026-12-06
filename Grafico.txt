@@ -1,4 +1,5 @@
 datos = data["Perfil"]
+Carlos Barragan Chumpitaz 1
 plt.hist(datos, bins=3, color=["red"])
 plt.title("Histograma de la variable Perfil")
 plt.xlabel('Valor')
@@ -7,4 +8,3 @@ plt.grid(True)
 plt.show()
 plt.show
 Esta es la última modificación
-Carlos Barragan Chumpitaz 1
