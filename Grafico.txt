@@ -1,7 +1,4 @@
-22222222222222222
 datos = data["Perfil"]
-xxxxxxxxxxxxxxxx
-yyyyyyyyyyyyyyy
 plt.hist(datos, bins=3, color=["red"])
 plt.title("Histograma de la variable Perfil")
 plt.xlabel('Valor')
