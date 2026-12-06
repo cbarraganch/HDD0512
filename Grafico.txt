@@ -1,5 +1,12 @@
 datos = data["Perfil"]
-Carlos Barragan Chumpitaz 1
+
+Carlos Barragan Chumpitaz 
+Carlos Barragan Chumpitaz 
+Carlos Barragan Chumpitaz 
+Carlos Barragan Chumpitaz 
+Carlos Barragan Chumpitaz 
+Carlos Barragan Chumpitaz 
+
 plt.hist(datos, bins=3, color=["red"])
 plt.title("Histograma de la variable Perfil")
 plt.xlabel('Valor')
