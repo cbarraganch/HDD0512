@@ -3,7 +3,6 @@ a = float(input("Ingrese el primer número: "))
 b = float(input("Ingrese el segundo número: "))
 c = float(input("Ingrese el tercer número: "))ssss
 
-Carlos Barragan 1
 
 # Encuentra el número más grande utilizando la función max().
 max_num = max(a, b, c, xxxx)
